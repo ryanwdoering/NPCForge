@@ -1,0 +1,1 @@
+Main-menu NPC builder for tModLoader that lets you dress a dummy player, export vanilla-style sprite sheets, save hostile and town NPC packages, and test them in-game.

@@ -1,0 +1,51 @@
+NPC Forge is a main-menu NPC builder for tModLoader.
+
+It lets you build an outfit on a dummy player, export a transparent Terraria-style sprite sheet, save the result as a hostile or town NPC package, and wire it into in-game behavior without hand-authoring every frame from scratch.
+
+What it does:
+- Fullscreen main-menu editor with live preview
+- Uses Terraria's real player renderer for armor, vanity, accessories, dyes, hair, and body colors
+- Supports vanilla and modded items
+- Lets you switch NPC sheet templates while keeping the outfit
+- Preview modes for idle, walk, jump, and full sheet playback
+- Exports transparent vertical sprite sheets
+- Keeps held weapons visible and aims ranged/caster poses closer to vanilla sheets
+- Saves NPC packages into fixed hostile and town slots
+- Generates town NPC head PNGs when you save town packages
+
+Hostile NPC setup:
+- Stats, hitbox, sprite scale, physics, drops, and audio
+- Attack tuning based on inherited vanilla AI behavior
+- Spawn pool controls for:
+  - day / night
+  - surface / sky / underground / underworld
+  - forest / desert / snow / jungle / hallow / corruption / crimson / dungeon
+  - mushroom / meteor / granite / marble / hive / graveyard
+
+Town NPC setup:
+- Stats and town attack tuning
+- Move-in requirements and active profile toggle
+- Shop tab for items the NPC should sell
+- Lines tab for random chat dialogue
+- Generated head icon for housing/chat use
+
+Main use flow:
+1. Open NPC Forge from the main menu.
+2. Pick a hostile or town slot in the gallery.
+3. Build the look in the editor.
+4. Open NPC Setup and configure stats, attacks, spawn/shop/dialog.
+5. Save the package.
+6. Test with normal spawning or debug commands.
+
+Debug commands:
+- /dripnpc list
+- /dripnpc town
+- /spawn town
+- /dripnpc <enemy profile name> [count]
+
+Saved files:
+- Saved NPC packages: Main.SavePath/ModLoader/NPCForge/SavedNPCs
+- Manual exports: Main.SavePath/ModLoader/NPCForge/Exports
+
+Current note:
+- Town NPC packages currently use the Guide-based town NPC pipeline.

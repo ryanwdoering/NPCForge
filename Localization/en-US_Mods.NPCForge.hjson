@@ -1,0 +1,201 @@
+NPCs: {
+	DripConfiguredEnemyNPC.DisplayName: Drip Configured Enemy N P C
+
+	DripConfiguredTownNPC: {
+		DisplayName: Drip Configured Town N P C
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripPackageTown_drip_20260321210131099: {
+		DisplayName: Drip Package Town_drip_20260321210131099
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripPackageEnemy_drip_20260321211531245.DisplayName: Drip Package Enemy_drip_20260321211531245
+	DripEnemyPackageSlot01.DisplayName: Drip Enemy Package Slot01
+	DripEnemyPackageSlot02.DisplayName: Drip Enemy Package Slot02
+	DripEnemyPackageSlot03.DisplayName: Drip Enemy Package Slot03
+	DripEnemyPackageSlot04.DisplayName: Drip Enemy Package Slot04
+	DripEnemyPackageSlot05.DisplayName: Drip Enemy Package Slot05
+	DripEnemyPackageSlot06.DisplayName: Drip Enemy Package Slot06
+	DripEnemyPackageSlot07.DisplayName: Drip Enemy Package Slot07
+	DripEnemyPackageSlot08.DisplayName: Drip Enemy Package Slot08
+	DripEnemyPackageSlot09.DisplayName: Drip Enemy Package Slot09
+	DripEnemyPackageSlot10.DisplayName: Drip Enemy Package Slot10
+	DripEnemyPackageSlot11.DisplayName: Drip Enemy Package Slot11
+	DripEnemyPackageSlot12.DisplayName: Drip Enemy Package Slot12
+	DripEnemyPackageSlot13.DisplayName: Drip Enemy Package Slot13
+	DripEnemyPackageSlot14.DisplayName: Drip Enemy Package Slot14
+	DripEnemyPackageSlot15.DisplayName: Drip Enemy Package Slot15
+	DripEnemyPackageSlot16.DisplayName: Drip Enemy Package Slot16
+	DripEnemyPackageSlot17.DisplayName: Drip Enemy Package Slot17
+	DripEnemyPackageSlot18.DisplayName: Drip Enemy Package Slot18
+	DripEnemyPackageSlot19.DisplayName: Drip Enemy Package Slot19
+	DripEnemyPackageSlot20.DisplayName: Drip Enemy Package Slot20
+	DripEnemyPackageSlot21.DisplayName: Drip Enemy Package Slot21
+	DripEnemyPackageSlot22.DisplayName: Drip Enemy Package Slot22
+	DripEnemyPackageSlot23.DisplayName: Drip Enemy Package Slot23
+	DripEnemyPackageSlot24.DisplayName: Drip Enemy Package Slot24
+
+	DripTownPackageSlot01: {
+		DisplayName: Drip Town Package Slot01
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot02: {
+		DisplayName: Drip Town Package Slot02
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot03: {
+		DisplayName: Drip Town Package Slot03
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot04: {
+		DisplayName: Drip Town Package Slot04
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot05: {
+		DisplayName: Drip Town Package Slot05
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot06: {
+		DisplayName: Drip Town Package Slot06
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot07: {
+		DisplayName: Drip Town Package Slot07
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripTownPackageSlot08: {
+		DisplayName: Drip Town Package Slot08
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripPackageEnemy_drip_20260321215411104.DisplayName: Drip Package Enemy_drip_20260321215411104
+
+	DripPackageTown_drip_20260321221455434: {
+		DisplayName: Drip Package Town_drip_20260321221455434
+
+		TownNPCMood: {
+			Content: I am content.
+			NoHome: I hate not having a home.
+			FarFromHome: I am too far from home.
+			LoveSpace: I love having so much space.
+			DislikeCrowded: I dislike how crowded I am.
+			HateCrowded: I hate how crowded I am.
+			LikeNPC_Princess: I like {NPCName}.
+			Princess_LovesNPC: I like {NPCName}.
+		}
+	}
+
+	DripPackageEnemy_drip_20260321233629190.DisplayName: Drip Package Enemy_drip_20260321233629190
+	DripPackageEnemy_drip_20260321233709024.DisplayName: Drip Package Enemy_drip_20260321233709024
+	DripPackageEnemy_drip_20260321235015450.DisplayName: Drip Package Enemy_drip_20260321235015450
+	DripPackageEnemy_drip_20260321235046700.DisplayName: Drip Package Enemy_drip_20260321235046700
+}

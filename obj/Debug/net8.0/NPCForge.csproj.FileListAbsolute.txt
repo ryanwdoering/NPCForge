@@ -1,0 +1,12 @@
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/bin/Debug/net8.0/NPCForge.deps.json
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/bin/Debug/net8.0/NPCForge.dll
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/bin/Debug/net8.0/NPCForge.pdb
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.csproj.AssemblyReference.cache
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.AssemblyInfoInputs.cache
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.AssemblyInfo.cs
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.csproj.CoreCompileInputs.cache
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.dll
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/refint/NPCForge.dll
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/NPCForge.pdb
+/Users/ryandoering/Library/Application Support/Terraria/tModLoader/ModSources/NPCForge/obj/Debug/net8.0/ref/NPCForge.dll
